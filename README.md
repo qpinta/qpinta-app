@@ -1,11 +1,11 @@
 ![Q Pinta? — ¿Qué sale este finde en Roca?](portada.png)
 
 <p align="center">
-  <a href="https://github.com/qpinta/qpinta-app/releases/latest"><img src="descargar.png" width="286" alt="Descargar para Android"></a>
+  <a href="https://github.com/qpinta/qpinta-app/releases/latest"><img src="https://raw.githubusercontent.com/qpinta/qpinta-app/main/descargar.png?v=1" width="286" alt="Descargar para Android"></a>
 </p>
 
 <p align="center">
-  <a href="https://qpinta.github.io/">Conocé Q Pinta?</a> · <a href="https://github.com/qpinta/qpinta-app/releases">Todas las versiones</a>
+  <a href="https://qpinta.github.io/"><strong>Conocé Q Pinta?</strong></a> · <a href="https://github.com/qpinta/qpinta-app/releases">Todas las versiones</a>
 </p>
 
 ## ¿Qué es?
