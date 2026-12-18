@@ -8,6 +8,14 @@
   <a href="https://qpinta.github.io/"><strong>Conocé Q Pinta?</strong></a> · <a href="https://github.com/qpinta/qpinta-app/releases">Todas las versiones</a>
 </p>
 
+## Del chat a la calle
+
+[![Ver el video de Q Pinta?](https://raw.githubusercontent.com/qpinta/qpinta-app/main/adelanto.gif)](https://qpinta.github.io/video.html)
+
+**[▶ Ver el video completo · 2:44](https://qpinta.github.io/video.html)**
+
+De un «¿qué hacemos hoy?» a una noche de jazz con amigos. El video incluye pantallas de diseño y funciones en desarrollo.
+
 ## ¿Qué es?
 
 Q Pinta? junta recitales, fiestas y teatro de General Roca para que encuentres un plan y lo pases a tus amigos. Hoy es una **demo Android 0.1.0**: anda offline, sin registro y sin usuarios reales.
