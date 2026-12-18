@@ -1,32 +1,56 @@
 ![Q Pinta? — ¿Qué sale este finde en Roca?](portada.png)
 
 <p align="center">
-  <a href="https://github.com/qpinta/app/releases/latest"><strong>Descargar para Android</strong></a>　·　
-  <a href="https://qpinta.github.io/">Visitar la web</a>　·　
-  <a href="https://github.com/qpinta/app/releases">Todas las versiones</a>
+  <a href="https://github.com/qpinta/qpinta-app/releases/latest"><img src="descargar.png" width="286" alt="Descargar para Android"></a>
 </p>
 
-## ¿Qué sale en General Roca?
+<p align="center">
+  <a href="https://qpinta.github.io/">Conocé Q Pinta?</a> · <a href="https://github.com/qpinta/qpinta-app/releases">Todas las versiones</a>
+</p>
 
-Q Pinta? reúne recitales, fiestas y teatro para que encuentres un plan y lo compartas con amigos. Empezamos en General Roca, Río Negro.
+## ¿Qué es?
 
-**En la demo 0.1.0** podés recorrer el inicio y explorar eventos de ejemplo sin conexión ni registro. Las fechas y los lugares son ilustrativos.
+Q Pinta? junta recitales, fiestas y teatro de General Roca para que encuentres un plan y lo pases a tus amigos. Hoy es una **demo Android 0.1.0**: anda offline, sin registro y sin usuarios reales.
 
-## Instalá la demo
+Adentro tenés filtros **Todos** y **Para vos** con datos de ejemplo, y tocás cualquier evento para abrir su ficha. Fechas y lugares son ilustrativos.
 
-1. Desde tu teléfono, abrí la [última versión](https://github.com/qpinta/app/releases/latest).
-2. En **Assets**, elegí el archivo que termina en **.apk**. Los archivos ZIP y TAR de GitHub contienen la presentación del proyecto.
-3. Abrí el APK y tocá **Instalar**. Si habilitaste el permiso de instalación para tu navegador, podés desactivarlo al terminar.
+## Instalá en 3 pasos
 
-La primera versión está preparada para Android 7 o superior con procesador ARM64. Si Android informa un conflicto de firma con una demo anterior, desinstalá esa copia antes de instalar la nueva.
+1. Abrí la [última versión](https://github.com/qpinta/qpinta-app/releases/latest) desde tu celu.
+2. En **Assets** bajá el archivo **.apk** (los archivos ZIP y TAR incluyen únicamente la presentación y las imágenes).
+3. Tocá el APK y elegí **Instalar**. Si te pide habilitar instalaciones desde el navegador, después podés desactivarlo.
+
+Es para Android 7 o superior, ARM64. Si Android avisa conflicto de firma con una demo anterior, desinstalala y volvé a intentar.
+
+## Un vistazo a la app
+
+<p align="center"><img src="recorrido.png" width="100%" alt="Diseños de referencia de las pantallas de Q Pinta?"></p>
+
+*Diseños de referencia de Para vos, la ficha de un evento y el mapa. Algunas funciones todavía están en desarrollo.*
 
 <details>
 <summary><strong>Ver la pantalla de inicio</strong></summary>
-<p align="center"><img src="inicio.png" width="310" alt="Inicio de Q Pinta? con historias, categorías y la tarjeta de Fiesta Solar"></p>
+<p align="center"><img src="inicio.png" width="310" alt="Inicio de Q Pinta? con historias, categorías y una tarjeta de evento"></p>
 </details>
+
+## ¿Y después?
+
+Queremos que organizar una salida en el Alto Valle sea tan fácil como mandar un «¿quién se suma?». Estamos diseñando invitaciones entre amigos, un mapa de eventos y un espacio para que los organizadores publiquen sus propuestas.
+
+Podés seguir el avance en [Releases](https://github.com/qpinta/qpinta-app/releases). En GitHub, elegí **Watch → Custom → Releases** para recibir avisos de nuevas versiones.
+
+## Preguntas frecuentes
+
+**¿Funciona sin conexión?** Sí. Una vez instalado el APK, podés explorar los eventos de ejemplo sin usar datos móviles.
+
+**¿Tengo que crear cuenta?** No. En la demo no hay usuarios ni cuentas.
+
+**¿Hay para iPhone?** Por ahora solo Android.
+
+## Contanos cómo te fue
+
+¿Qué plan te gustaría encontrar en Roca? Si encontraste un error, contanos qué estabas haciendo, el modelo del celular y tu versión de Android. Escribinos a [altovalletechnologies@gmail.com](mailto:altovalletechnologies@gmail.com).
 
 ---
 
-Este es el canal oficial de distribución de **Q Pinta?**. El código de la aplicación se mantiene privado.
-
-[Alto Valle Technologies](https://altovalletechnologies.com/) · [Contacto](mailto:altovalletechnologies@gmail.com)
+Canal oficial de **Q Pinta?** · Código privado · Hecho por [Alto Valle Technologies](https://altovalletechnologies.com/)
