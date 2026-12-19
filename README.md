@@ -1,4 +1,4 @@
-![Q Pinta? — ¿Qué sale este finde en Roca?](portada.png)
+![Q Pinta? — ¿Qué sale este finde en tu ciudad?](portada.png)
 
 <p align="center">
   <a href="https://github.com/qpinta/qpinta-app/releases/latest"><img src="https://raw.githubusercontent.com/qpinta/qpinta-app/main/descargar.png?v=1" width="286" alt="Descargar para Android"></a>
@@ -18,7 +18,7 @@ De un «¿qué hacemos hoy?» a una noche de jazz con amigos. El video incluye p
 
 ## ¿Qué es?
 
-Q Pinta? junta recitales, fiestas y teatro de General Roca para que encuentres un plan y lo pases a tus amigos. Hoy es una **demo Android 0.1.0**: anda offline, sin registro y sin usuarios reales.
+Q Pinta? junta recitales, fiestas y teatro en tu ciudad y en otros destinos para que encuentres un plan y lo pases a tus amigos. Hoy es una **demo Android 0.1.0**: anda offline, sin registro y sin usuarios reales.
 
 Adentro tenés filtros **Todos** y **Para vos** con datos de ejemplo, y tocás cualquier evento para abrir su ficha. Fechas y lugares son ilustrativos.
 
@@ -43,7 +43,7 @@ Es para Android 7 o superior, ARM64. Si Android avisa conflicto de firma con una
 
 ## ¿Y después?
 
-Queremos que organizar una salida en el Alto Valle sea tan fácil como mandar un «¿quién se suma?». Estamos diseñando invitaciones entre amigos, un mapa de eventos y un espacio para que los organizadores publiquen sus propuestas.
+Queremos que organizar una salida donde estés sea tan fácil como mandar un «¿quién se suma?». Estamos diseñando invitaciones entre amigos, un mapa de eventos y un espacio para que los organizadores publiquen sus propuestas.
 
 Podés seguir el avance en [Releases](https://github.com/qpinta/qpinta-app/releases). En GitHub, elegí **Watch → Custom → Releases** para recibir avisos de nuevas versiones.
 
@@ -57,7 +57,7 @@ Podés seguir el avance en [Releases](https://github.com/qpinta/qpinta-app/relea
 
 ## Contanos cómo te fue
 
-¿Qué plan te gustaría encontrar en Roca? Si encontraste un error, contanos qué estabas haciendo, el modelo del celular y tu versión de Android. Escribinos a [altovalletechnologies@gmail.com](mailto:altovalletechnologies@gmail.com).
+¿Qué plan te gustaría encontrar en tu ciudad? Si encontraste un error, contanos qué estabas haciendo, el modelo del celular y tu versión de Android. Escribinos a [altovalletechnologies@gmail.com](mailto:altovalletechnologies@gmail.com).
 
 ---
 
