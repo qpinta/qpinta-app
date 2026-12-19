@@ -18,9 +18,9 @@ De un «¿qué hacemos hoy?» a una noche de jazz con amigos. El video incluye p
 
 ## ¿Qué es?
 
-Q Pinta? junta recitales, fiestas y teatro en tu ciudad y en otros destinos para que encuentres un plan y lo pases a tus amigos. Hoy es una **demo Android 0.1.0**: anda offline, sin registro y sin usuarios reales.
+Q Pinta? junta recitales, fiestas y teatro en tu ciudad y en otros destinos para que encuentres un plan y lo pases a tus amigos. Hoy es una **demo Android 0.2.0**: anda offline, sin registro y sin usuarios reales.
 
-Adentro tenés filtros **Todos** y **Para vos** con datos de ejemplo, y tocás cualquier evento para abrir su ficha. Fechas y lugares son ilustrativos.
+Tocá **Tu ciudad** en Inicio o Mapa y elegí un destino de ejemplo. Tenés filtros **Todos** y **Para vos** con datos de ejemplo, y tocás cualquier evento para abrir su ficha. Fechas y lugares son ilustrativos.
 
 ## Instalá en 3 pasos
 
@@ -43,7 +43,7 @@ Es para Android 7 o superior, ARM64. Si Android avisa conflicto de firma con una
 
 ## ¿Y después?
 
-Queremos que organizar una salida donde estés sea tan fácil como mandar un «¿quién se suma?». Estamos diseñando invitaciones entre amigos, un mapa de eventos y un espacio para que los organizadores publiquen sus propuestas.
+Queremos que organizar una salida donde estés sea tan fácil como mandar un «¿quién se suma?». Estamos diseñando invitaciones entre amigos y un espacio para que los organizadores publiquen sus propuestas.
 
 Podés seguir el avance en [Releases](https://github.com/qpinta/qpinta-app/releases). En GitHub, elegí **Watch → Custom → Releases** para recibir avisos de nuevas versiones.
 
